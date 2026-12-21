@@ -1,0 +1,2344 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/3/2026 11:15:08 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="UTENTE-Q3NL7IKE"
+  DTS:CreatorName="UTENTE-Q3NL7IKE\LDS"
+  DTS:DTSID="{EBDF75C9-6D66-441B-975B-1ACB41C24039}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5270.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionBuild="3"
+  DTS:VersionGUID="{90C2C03D-EC92-4204-BC0A-964FFCF3B308}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[131.114.50.57.Group_ID_14_DB.Group_ID_14]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{F0C911CA-0A49-4515-B8ED-4E7C60274518}"
+      DTS:ObjectName="131.114.50.57.Group_ID_14_DB.Group_ID_14">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=Group_ID_14_DB;Provider=SQLNCLI11.1;Persist Security Info=True;Application Name=SSIS-Package-{F0C911CA-0A49-4515-B8ED-4E7C60274518}131.114.50.57.Group_ID_14_DB.Group_ID_14;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAFFZgJGxirUy0hQP3pMtQZAAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAAAB0LBRzDhQoh4VCP2JKAUPyK6/t4QVycroRkUmNb+9YQAAAAAOgAAAAAIAACAAAAAqGMPQAT9ArHeK+q6CET/d+NivLGeNtzerlPVBgljR9SAAAADfJ4F63jgkWEBvlphlKfOUv12+1KgBmu/oUjVIwUPtZUAAAAA7UjwH93udOTP9jU+VpaehKMB8PzAffIGED+BVtMBxYW+/pwTVo3P5H2aplNfiVWv/9YpWSELxCcZuW9fV3N8l</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[CategoryAvgRatio.csv]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{02510351-7FBC-4A3C-8F86-71EB56030643}"
+      DTS:ObjectName="CategoryAvgRatio.csv">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="C:\truth-social-data-warehouse\results\CategoryAvgRatio.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="100"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Category"
+              DTS:DTSID="{C4650845-3EF6-4487-B9EA-6A92BDB554E8}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Likes"
+              DTS:DTSID="{AC9A180A-EE65-480A-8A91-94F3D3C7F59F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Posts"
+              DTS:DTSID="{5ADDBEAA-95A7-46C3-9AF1-E6D71FD9E91D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TotLikes"
+              DTS:DTSID="{5A4D9E6A-7DA9-4825-86AA-278E026AA2F0}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="TotPosts"
+              DTS:DTSID="{3299A6C4-48EC-44DA-945C-EC41809B0910}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="5"
+              DTS:TextQualified="True"
+              DTS:ObjectName="AvgCat"
+              DTS:DTSID="{DB8597A6-DB33-4BCA-A726-CF35EB2B8AF9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="5"
+              DTS:TextQualified="True"
+              DTS:ObjectName="AvgOth"
+              DTS:DTSID="{6AC4EE1C-1C03-4063-AA46-2AA72C3A6BF2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:DataType="5"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Ratio"
+              DTS:DTSID="{3FC3297B-B70C-4C25-87AE-D2B19F4A2A2B}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\DF_CategoryAvg"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{41A48569-3FFD-4084-BC65-D8B7BD5DC4FF}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DF_CategoryAvg"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DF_CategoryAvg\Aggregate"
+              componentClassID="Microsoft.Aggregate"
+              contactInfo="Aggregate;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;3"
+              description="Aggregates data with functions such as Average, Sum, Count, Max, and Min. For example, group data to compute the sum of sales per product or the average visits per day."
+              name="Aggregate"
+              version="3">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                  name="KeyScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                  name="Keys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of distinct values in a column that the aggregation counts distinctly. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no CountDistinctScale value is used."
+                  name="CountDistinctScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of distinct values in a column that the aggregation counts distinctly. If a CountDistinctScale value is specified, the value in CountDistinctKeys takes precedence."
+                  name="CountDistinctKeys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage by which memory can be extended during the aggregation. Valid values are between 1 and 100."
+                  name="AutoExtendFactor">25</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\DF_CategoryAvg\Aggregate.Inputs[Aggregate Input 1]"
+                  name="Aggregate Input 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate.Inputs[Aggregate Input 1].Columns[Category]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="Category"
+                      lineageId="Package\DF_CategoryAvg\Lookup.Outputs[Lookup Match Output].Columns[Category]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate.Inputs[Aggregate Input 1].Columns[K]"
+                      cachedDataType="i4"
+                      cachedName="K"
+                      lineageId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[K]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate.Inputs[Aggregate Input 1].Columns[IsLike]"
+                      cachedDataType="i4"
+                      cachedName="IsLike"
+                      lineageId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[IsLike]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate.Inputs[Aggregate Input 1].Columns[IsPost]"
+                      cachedDataType="i4"
+                      cachedName="IsPost"
+                      lineageId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[IsPost]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1]"
+                  name="Aggregate Output 1">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                      name="KeyScale"
+                      typeConverter="KeyScaleType">0</property>
+                    <property
+                      dataType="System.Null"
+                      description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                      name="Keys" />
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Category]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Category]"
+                      name="Category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\DF_CategoryAvg\Lookup.Outputs[Lookup Match Output].Columns[Category]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[K]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[K]"
+                      name="K">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[K]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Likes]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Likes]"
+                      name="Likes">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[IsLike]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Posts]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Posts]"
+                      name="Posts">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[IsPost]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_CategoryAvg\Aggregate 1"
+              componentClassID="Microsoft.Aggregate"
+              contactInfo="Aggregate;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;3"
+              description="Aggregates data with functions such as Average, Sum, Count, Max, and Min. For example, group data to compute the sum of sales per product or the average visits per day."
+              name="Aggregate 1"
+              version="3">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                  name="KeyScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                  name="Keys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of distinct values in a column that the aggregation counts distinctly. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no CountDistinctScale value is used."
+                  name="CountDistinctScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of distinct values in a column that the aggregation counts distinctly. If a CountDistinctScale value is specified, the value in CountDistinctKeys takes precedence."
+                  name="CountDistinctKeys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage by which memory can be extended during the aggregation. Valid values are between 1 and 100."
+                  name="AutoExtendFactor">25</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\DF_CategoryAvg\Aggregate 1.Inputs[Aggregate Input 1]"
+                  name="Aggregate Input 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate 1.Inputs[Aggregate Input 1].Columns[K]"
+                      cachedDataType="i4"
+                      cachedName="K"
+                      lineageId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[K]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate 1.Inputs[Aggregate Input 1].Columns[Likes]"
+                      cachedDataType="i8"
+                      cachedName="Likes"
+                      lineageId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Likes]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate 1.Inputs[Aggregate Input 1].Columns[Posts]"
+                      cachedDataType="i8"
+                      cachedName="Posts"
+                      lineageId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Posts]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1]"
+                  name="Aggregate Output 1">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                      name="KeyScale"
+                      typeConverter="KeyScaleType">0</property>
+                    <property
+                      dataType="System.Null"
+                      description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                      name="Keys" />
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1].Columns[K]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1].Columns[K]"
+                      name="K">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[K]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1].Columns[TotLikes]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1].Columns[TotLikes]"
+                      name="TotLikes">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Likes]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1].Columns[TotPosts]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1].Columns[TotPosts]"
+                      name="TotPosts">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Posts]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_CategoryAvg\Conditional Split"
+              componentClassID="Microsoft.ConditionalSplit"
+              contactInfo="Conditional Split;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Routes data rows to different outputs depending on the content of the data. Use conditions (SSIS expressions) to specify which rows are routed. For example, separate records that need to be cleaned from those that are ready to be loaded or route only a subset of records."
+              name="Conditional Split"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DF_CategoryAvg\Conditional Split.Inputs[Conditional Split Input]"
+                  description="Input to the Conditional Split Transformation"
+                  name="Conditional Split Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Conditional Split.Inputs[Conditional Split Input].Columns[IsLike]"
+                      cachedDataType="i4"
+                      cachedName="IsLike"
+                      lineageId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[IsLike]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Conditional Split.Inputs[Conditional Split Input].Columns[IsPost]"
+                      cachedDataType="i4"
+                      cachedName="IsPost"
+                      lineageId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[IsPost]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_CategoryAvg\Conditional Split.Outputs[Keep]"
+                  description="Output 1 of the Conditional Split Transformation"
+                  errorOrTruncationOperation="Computation"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Keep"
+                  synchronousInputId="Package\DF_CategoryAvg\Conditional Split.Inputs[Conditional Split Input]"
+                  truncationRowDisposition="FailComponent">
+                  <properties>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the expression. This expression version uses lineage identifiers instead of column names."
+                      name="Expression">#{Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[IsLike]} == 1 || #{Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[IsPost]} == 1</property>
+                    <property
+                      containsID="true"
+                      dataType="System.String"
+                      description="Specifies the friendly version of the expression. This expression version uses column names."
+                      expressionType="Notify"
+                      name="FriendlyExpression">IsLike == 1 || IsPost == 1</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the position of the condition in the list of conditions that the transformation evaluates. The evaluation order is from the lowest to the highest value."
+                      name="EvaluationOrder">0</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF_CategoryAvg\Conditional Split.Outputs[Conditional Split Default Output]"
+                  description="Default Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  name="Conditional Split Default Output"
+                  synchronousInputId="Package\DF_CategoryAvg\Conditional Split.Inputs[Conditional Split Input]">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      name="IsDefaultOut">true</property>
+                  </properties>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF_CategoryAvg\Conditional Split.Outputs[Conditional Split Error Output]"
+                  description="Error Output of the Conditional Split Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Conditional Split Error Output"
+                  synchronousInputId="Package\DF_CategoryAvg\Conditional Split.Inputs[Conditional Split Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Conditional Split.Outputs[Conditional Split Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_CategoryAvg\Derived Column"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Derived Column"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DF_CategoryAvg\Derived Column.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column.Inputs[Derived Column Input].Columns[EventType]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="3"
+                      cachedName="EventType"
+                      lineageId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DF_CategoryAvg\Derived Column.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[IsLike]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[IsLike]"
+                      name="IsLike"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[ISNULL](#{Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]}) ? 0 : ([TRIM]((DT_WSTR,3)#{Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]}) == "LI" ? 1 : 0)</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">ISNULL(EventType) ? 0 : (TRIM((DT_WSTR,3)EventType) == "LI" ? 1 : 0)</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[K]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[K]"
+                      name="K"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">1</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">1</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[IsPost]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output].Columns[IsPost]"
+                      name="IsPost"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">([TRIM](#{Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]}) == "CR" || [TRIM](#{Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]}) == "RET") ? 1 : 0</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(TRIM(EventType) == "CR" || TRIM(EventType) == "RET") ? 1 : 0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DF_CategoryAvg\Derived Column.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_CategoryAvg\Derived Column 1"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Derived Column 1"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DF_CategoryAvg\Derived Column 1.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 1.Inputs[Derived Column Input].Columns[Likes]"
+                      cachedDataType="i8"
+                      cachedName="Likes"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Likes]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 1.Inputs[Derived Column Input].Columns[Posts]"
+                      cachedDataType="i8"
+                      cachedName="Posts"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Posts]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 1.Inputs[Derived Column Input].Columns[TotLikes]"
+                      cachedDataType="i8"
+                      cachedName="TotLikes"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[TotLikes]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 1.Inputs[Derived Column Input].Columns[TotPosts]"
+                      cachedDataType="i8"
+                      cachedName="TotPosts"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[TotPosts]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DF_CategoryAvg\Derived Column 1.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgCat]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgCat]"
+                      name="AvgCat"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">#{Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Posts]} == 0 ? NULL(DT_R8) : (DT_R8)#{Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Likes]} / #{Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Posts]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">Posts == 0 ? NULL(DT_R8) : (DT_R8)Likes / Posts</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgOth]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgOth]"
+                      name="AvgOth"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">(#{Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[TotPosts]} - #{Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Posts]}) == 0 ? NULL(DT_R8) : (DT_R8)(#{Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[TotLikes]} - #{Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Likes]}) / (#{Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[TotPosts]} - #{Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Posts]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(TotPosts - Posts) == 0 ? NULL(DT_R8) : (DT_R8)(TotLikes - Likes) / (TotPosts - Posts)</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DF_CategoryAvg\Derived Column 1.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_CategoryAvg\Derived Column 2"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Derived Column 2"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DF_CategoryAvg\Derived Column 2.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 2.Inputs[Derived Column Input].Columns[AvgCat]"
+                      cachedDataType="r8"
+                      cachedName="AvgCat"
+                      lineageId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgCat]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 2.Inputs[Derived Column Input].Columns[AvgOth]"
+                      cachedDataType="r8"
+                      cachedName="AvgOth"
+                      lineageId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgOth]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_CategoryAvg\Derived Column 2.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DF_CategoryAvg\Derived Column 2.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 2.Outputs[Derived Column Output].Columns[Ratio]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_CategoryAvg\Derived Column 2.Outputs[Derived Column Output].Columns[Ratio]"
+                      name="Ratio"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">([ISNULL](#{Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgCat]}) || [ISNULL](#{Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgOth]}) || #{Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgOth]} == 0) ? NULL(DT_R8) : #{Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgCat]} / #{Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgOth]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(ISNULL(AvgCat) || ISNULL(AvgOth) || AvgOth == 0) ? NULL(DT_R8) : AvgCat / AvgOth</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF_CategoryAvg\Derived Column 2.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DF_CategoryAvg\Derived Column 2.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 2.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Derived Column 2.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Derived Column 2.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Derived Column 2.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_CategoryAvg\Flat File Destination"
+              componentClassID="Microsoft.FlatFileDestination"
+              contactInfo="Flat File Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Destination"
+              localeId="1033"
+              name="Flat File Destination"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether the data will overwrite or append to the destination file."
+                  name="Overwrite">true</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the text to write to the destination file before any data is written."
+                  expressionType="Notify"
+                  name="Header" />
+                <property
+                  dataType="System.Boolean"
+                  description="When text qualifier is enabled, specifies whether the text qualifier in the data written to the destination file will be escaped or not."
+                  name="EscapeQualifier">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DF_CategoryAvg\Flat File Destination.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[CategoryAvgRatio.csv]"
+                  connectionManagerRefId="Package.ConnectionManagers[CategoryAvgRatio.csv]"
+                  name="FlatFileConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input]"
+                  hasSideEffects="true"
+                  name="Flat File Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].Columns[Category]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="Category"
+                      externalMetadataColumnId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[Category]"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Category]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].Columns[Likes]"
+                      cachedDataType="i8"
+                      cachedName="Likes"
+                      externalMetadataColumnId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[Likes]"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Likes]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].Columns[Posts]"
+                      cachedDataType="i8"
+                      cachedName="Posts"
+                      externalMetadataColumnId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[Posts]"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Posts]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].Columns[TotLikes]"
+                      cachedDataType="i8"
+                      cachedName="TotLikes"
+                      externalMetadataColumnId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[TotLikes]"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[TotLikes]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].Columns[TotPosts]"
+                      cachedDataType="i8"
+                      cachedName="TotPosts"
+                      externalMetadataColumnId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[TotPosts]"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[TotPosts]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].Columns[AvgCat]"
+                      cachedDataType="r8"
+                      cachedName="AvgCat"
+                      externalMetadataColumnId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[AvgCat]"
+                      lineageId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgCat]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].Columns[AvgOth]"
+                      cachedDataType="r8"
+                      cachedName="AvgOth"
+                      externalMetadataColumnId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[AvgOth]"
+                      lineageId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output].Columns[AvgOth]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].Columns[Ratio]"
+                      cachedDataType="r8"
+                      cachedName="Ratio"
+                      externalMetadataColumnId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[Ratio]"
+                      lineageId="Package\DF_CategoryAvg\Derived Column 2.Outputs[Derived Column Output].Columns[Ratio]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[Category]"
+                      dataType="wstr"
+                      length="100"
+                      name="Category" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[Likes]"
+                      dataType="i8"
+                      name="Likes" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[Posts]"
+                      dataType="i8"
+                      name="Posts" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[TotLikes]"
+                      dataType="i8"
+                      name="TotLikes" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[TotPosts]"
+                      dataType="i8"
+                      name="TotPosts" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[AvgCat]"
+                      dataType="r8"
+                      name="AvgCat" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[AvgOth]"
+                      dataType="r8"
+                      name="AvgOth" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[Ratio]"
+                      dataType="r8"
+                      name="Ratio" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+            </component>
+            <component
+              refId="Package\DF_CategoryAvg\Lookup"
+              componentClassID="Microsoft.Lookup"
+              contactInfo="Lookup;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;6"
+              description="Joins additional columns to the data flow by looking up values in a table. For example, join to the 'employee id' column the employees table to get 'hire date' and 'employee name'. We recommend this transformation when the lookup table can fit into memory."
+              name="Lookup"
+              usesDispositions="true"
+              version="6">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement that generates the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from [dbo].[Truths_IS]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies a SQL statement that uses parameters to generate the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommandParam"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select * from [dbo].[Truths_IS]) [refTable]
+where [refTable].[TruthId] = ?</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the type of connection used to access the reference dataset."
+                  name="ConnectionType"
+                  typeConverter="LookupConnectionType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the cache type of the lookup table."
+                  name="CacheType"
+                  typeConverter="CacheType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies how the Lookup transformation handles rows without matching entries in the reference data set."
+                  name="NoMatchBehavior"
+                  typeConverter="LookupNoMatchBehavior">1</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage of the cache that is allocated for rows with no matching entries in the reference dataset."
+                  name="NoMatchCachePercentage">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Maximum Memory Usage for Reference Cache on a 32 bit platform."
+                  name="MaxMemoryUsage">25</property>
+                <property
+                  dataType="System.Int64"
+                  description="Maximum Memory Usage for Reference Cache on a 64 bit platform."
+                  name="MaxMemoryUsage64">25</property>
+                <property
+                  dataType="System.String"
+                  description="Indicates whether to reference metadata in an XML format."
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="TruthId" dataType="DT_I8" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="IsRetruth" dataType="DT_BOOL" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="IsReply" dataType="DT_BOOL" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="OriginalTruth" dataType="DT_I8" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="TruthRetruthed" dataType="DT_I8" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="Category" dataType="DT_WSTR" length="100" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="Hashtag" dataType="DT_WSTR" length="512" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="MediaSizeMB" dataType="DT_R8" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                <property
+                  containsID="true"
+                  dataType="System.String"
+                  description="Specifies the list of lineage identifiers that map to the parameters that the SQL statement in the SQLCommand property uses. Entries in the list are separated by semicolons."
+                  name="ParameterMap">#{Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].Columns[TruthId]};</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Determines whether duplicate keys in the reference data should be treated as errors when full cache mode is used."
+                  name="TreatDuplicateKeysAsError">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DF_CategoryAvg\Lookup.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[131.114.50.57.Group_ID_14_DB.Group_ID_14]"
+                  connectionManagerRefId="Package.ConnectionManagers[131.114.50.57.Group_ID_14_DB.Group_ID_14]"
+                  description="Connection manager used to access lookup data."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DF_CategoryAvg\Lookup.Inputs[Lookup Input]"
+                  name="Lookup Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Lookup.Inputs[Lookup Input].Columns[TruthId]"
+                      cachedDataType="i8"
+                      cachedName="TruthId"
+                      lineageId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].Columns[TruthId]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table that a column joins."
+                          name="JoinToReferenceColumn">TruthId</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_CategoryAvg\Lookup.Outputs[Lookup Match Output]"
+                  errorOrTruncationOperation="Lookup"
+                  exclusionGroup="1"
+                  name="Lookup Match Output"
+                  synchronousInputId="Package\DF_CategoryAvg\Lookup.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Lookup.Outputs[Lookup Match Output].Columns[Category]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Copy Column"
+                      length="100"
+                      lineageId="Package\DF_CategoryAvg\Lookup.Outputs[Lookup Match Output].Columns[Category]"
+                      name="Category"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn">Category</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF_CategoryAvg\Lookup.Outputs[Lookup No Match Output]"
+                  description="The Lookup output that handles rows with no matching entries in the reference dataset. Use this output when the NoMatchBehavior property is set to &quot;Send rows with no matching entries to the no match output.&quot;"
+                  exclusionGroup="1"
+                  name="Lookup No Match Output"
+                  synchronousInputId="Package\DF_CategoryAvg\Lookup.Inputs[Lookup Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF_CategoryAvg\Lookup.Outputs[Lookup Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Lookup Error Output"
+                  synchronousInputId="Package\DF_CategoryAvg\Lookup.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Lookup.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Lookup.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Lookup.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Lookup.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_CategoryAvg\Merge Join"
+              componentClassID="Microsoft.MergeJoin"
+              contactInfo="Merge Join;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Combine two sorted data flows into one using the FULL, LEFT, or INNER join. We recommend this transformation when data flows can be sorted at their sources."
+              name="Merge Join"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the type of join to perform."
+                  name="JoinType"
+                  typeConverter="JoinType">2</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the number of columns in the ordering key."
+                  name="NumKeyColumns">1</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the null values are treated as equal values."
+                  name="TreatNullsAsEqual">true</property>
+                <property
+                  dataType="System.Int32"
+                  description="Indicates the requested maximum buffers per input before blocking."
+                  name="MaxBuffersPerInput">5</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Left Input]"
+                  hasSideEffects="true"
+                  name="Merge Join Left Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Left Input].Columns[K]"
+                      cachedDataType="i4"
+                      cachedName="K"
+                      cachedSortKeyPosition="1"
+                      lineageId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output].Columns[K]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Left Input].Columns[Category]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="Category"
+                      lineageId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output].Columns[Category]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Left Input].Columns[Likes]"
+                      cachedDataType="i8"
+                      cachedName="Likes"
+                      lineageId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output].Columns[Likes]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Left Input].Columns[Posts]"
+                      cachedDataType="i8"
+                      cachedName="Posts"
+                      lineageId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output].Columns[Posts]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+                <input
+                  refId="Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Right Input]"
+                  hasSideEffects="true"
+                  name="Merge Join Right Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Right Input].Columns[K]"
+                      cachedDataType="i4"
+                      cachedName="K"
+                      cachedSortKeyPosition="1"
+                      lineageId="Package\DF_CategoryAvg\Sort 1.Outputs[Sort Output].Columns[K]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Right Input].Columns[TotLikes]"
+                      cachedDataType="i8"
+                      cachedName="TotLikes"
+                      lineageId="Package\DF_CategoryAvg\Sort 1.Outputs[Sort Output].Columns[TotLikes]" />
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Right Input].Columns[TotPosts]"
+                      cachedDataType="i8"
+                      cachedName="TotPosts"
+                      lineageId="Package\DF_CategoryAvg\Sort 1.Outputs[Sort Output].Columns[TotPosts]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output]"
+                  name="Merge Join Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Category]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Category]"
+                      name="Category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Left Input].Columns[Category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Likes]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Likes]"
+                      name="Likes">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Left Input].Columns[Likes]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Posts]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[Posts]"
+                      name="Posts">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Left Input].Columns[Posts]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[TotLikes]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[TotLikes]"
+                      name="TotLikes">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Right Input].Columns[TotLikes]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[TotPosts]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output].Columns[TotPosts]"
+                      name="TotPosts">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="The input column associated with this output column"
+                          name="InputColumnID">#{Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Right Input].Columns[TotPosts]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_CategoryAvg\Multicast"
+              componentClassID="Microsoft.Multicast"
+              contactInfo="Multicast;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Distributes every input row to every row in one or more outputs. For example, branch your data flow to make a copy of data so that some values can be masked before sharing with external partners."
+              name="Multicast">
+              <inputs>
+                <input
+                  refId="Package\DF_CategoryAvg\Multicast.Inputs[Multicast Input 1]"
+                  name="Multicast Input 1">
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_CategoryAvg\Multicast.Outputs[Multicast Output 1]"
+                  deleteOutputOnPathDetached="true"
+                  name="Multicast Output 1"
+                  synchronousInputId="Package\DF_CategoryAvg\Multicast.Inputs[Multicast Input 1]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF_CategoryAvg\Multicast.Outputs[Multicast Output 2]"
+                  deleteOutputOnPathDetached="true"
+                  name="Multicast Output 2"
+                  synchronousInputId="Package\DF_CategoryAvg\Multicast.Inputs[Multicast Input 1]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF_CategoryAvg\Multicast.Outputs[Multicast Output 3]"
+                  dangling="true"
+                  deleteOutputOnPathDetached="true"
+                  name="Multicast Output 3"
+                  synchronousInputId="Package\DF_CategoryAvg\Multicast.Inputs[Multicast Input 1]">
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_CategoryAvg\OLE DB Source"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+              description="OLE DB Source"
+              name="OLE DB Source"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[Events_IS]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mappings between the parameters in the SQL command and variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DF_CategoryAvg\OLE DB Source.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[131.114.50.57.Group_ID_14_DB.Group_ID_14]"
+                  connectionManagerRefId="Package.ConnectionManagers[131.114.50.57.Group_ID_14_DB.Group_ID_14]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output]"
+                  name="OLE DB Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].Columns[TruthId]"
+                      dataType="i8"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[TruthId]"
+                      lineageId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].Columns[TruthId]"
+                      name="TruthId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[EventType]"
+                      length="3"
+                      lineageId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]"
+                      name="EventType"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[EventId]"
+                      dataType="i4"
+                      name="EventId" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[UserId]"
+                      dataType="i4"
+                      name="UserId" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[AuthorId]"
+                      dataType="i4"
+                      name="AuthorId" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[TruthId]"
+                      dataType="i8"
+                      name="TruthId" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[DateId]"
+                      dataType="i4"
+                      name="DateId" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[EventType]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      name="EventType" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Hashtag]"
+                      dataType="wstr"
+                      length="512"
+                      name="Hashtag" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[MediaSizeMB]"
+                      dataType="r8"
+                      name="MediaSizeMB" />
+                    <externalMetadataColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[EventDateTimeET]"
+                      dataType="dbTime2"
+                      name="EventDateTimeET" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Error Output]"
+                  isErrorOut="true"
+                  name="OLE DB Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[TruthId]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[TruthId]"
+                      name="TruthId" />
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[EventType]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      lineageId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[EventType]"
+                      name="EventType" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_CategoryAvg\Sort"
+              componentClassID="Microsoft.Sort"
+              contactInfo="Sort;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Sorts input data in ascending or descending order when it cannot be sorted at its source. For example, sort sales data by 'customer id' before it is written to a flat file and delivered to another department. Note: We do not recommend this transformation for large data flows."
+              name="Sort"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the Sort transformation removes rows with duplicate sort values."
+                  name="EliminateDuplicates">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the maximum number of threads to use for sorting."
+                  expressionType="Notify"
+                  name="MaximumThreads">-1</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\DF_CategoryAvg\Sort.Inputs[Sort Input]"
+                  name="Sort Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Sort.Inputs[Sort Input].Columns[Category]"
+                      cachedDataType="wstr"
+                      cachedLength="100"
+                      cachedName="Category"
+                      lineageId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Category]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Sort.Inputs[Sort Input].Columns[K]"
+                      cachedDataType="i4"
+                      cachedName="K"
+                      lineageId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[K]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">1</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Sort.Inputs[Sort Input].Columns[Likes]"
+                      cachedDataType="i8"
+                      cachedName="Likes"
+                      lineageId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Likes]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Sort.Inputs[Sort Input].Columns[Posts]"
+                      cachedDataType="i8"
+                      cachedName="Posts"
+                      lineageId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Posts]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output]"
+                  isSorted="true"
+                  name="Sort Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output].Columns[Category]"
+                      dataType="wstr"
+                      length="100"
+                      lineageId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output].Columns[Category]"
+                      name="Category">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Category]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output].Columns[K]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output].Columns[K]"
+                      name="K"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[K]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output].Columns[Likes]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output].Columns[Likes]"
+                      name="Likes">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Likes]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output].Columns[Posts]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output].Columns[Posts]"
+                      name="Posts">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1].Columns[Posts]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_CategoryAvg\Sort 1"
+              componentClassID="Microsoft.Sort"
+              contactInfo="Sort;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Sorts input data in ascending or descending order when it cannot be sorted at its source. For example, sort sales data by 'customer id' before it is written to a flat file and delivered to another department. Note: We do not recommend this transformation for large data flows."
+              name="Sort 1"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the Sort transformation removes rows with duplicate sort values."
+                  name="EliminateDuplicates">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the maximum number of threads to use for sorting."
+                  expressionType="Notify"
+                  name="MaximumThreads">-1</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\DF_CategoryAvg\Sort 1.Inputs[Sort Input]"
+                  name="Sort Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Sort 1.Inputs[Sort Input].Columns[K]"
+                      cachedDataType="i4"
+                      cachedName="K"
+                      lineageId="Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1].Columns[K]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">1</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Sort 1.Inputs[Sort Input].Columns[TotLikes]"
+                      cachedDataType="i8"
+                      cachedName="TotLikes"
+                      lineageId="Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1].Columns[TotLikes]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\DF_CategoryAvg\Sort 1.Inputs[Sort Input].Columns[TotPosts]"
+                      cachedDataType="i8"
+                      cachedName="TotPosts"
+                      lineageId="Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1].Columns[TotPosts]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">0</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_CategoryAvg\Sort 1.Outputs[Sort Output]"
+                  isSorted="true"
+                  name="Sort Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Sort 1.Outputs[Sort Output].Columns[K]"
+                      dataType="i4"
+                      lineageId="Package\DF_CategoryAvg\Sort 1.Outputs[Sort Output].Columns[K]"
+                      name="K"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1].Columns[K]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Sort 1.Outputs[Sort Output].Columns[TotLikes]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\Sort 1.Outputs[Sort Output].Columns[TotLikes]"
+                      name="TotLikes">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1].Columns[TotLikes]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_CategoryAvg\Sort 1.Outputs[Sort Output].Columns[TotPosts]"
+                      dataType="i8"
+                      lineageId="Package\DF_CategoryAvg\Sort 1.Outputs[Sort Output].Columns[TotPosts]"
+                      name="TotPosts">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1].Columns[TotPosts]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DF_CategoryAvg.Paths[Aggregate Output 1]"
+              endId="Package\DF_CategoryAvg\Multicast.Inputs[Multicast Input 1]"
+              name="Aggregate Output 1"
+              startId="Package\DF_CategoryAvg\Aggregate.Outputs[Aggregate Output 1]" />
+            <path
+              refId="Package\DF_CategoryAvg.Paths[Aggregate Output 11]"
+              endId="Package\DF_CategoryAvg\Sort 1.Inputs[Sort Input]"
+              name="Aggregate Output 1"
+              startId="Package\DF_CategoryAvg\Aggregate 1.Outputs[Aggregate Output 1]" />
+            <path
+              refId="Package\DF_CategoryAvg.Paths[Derived Column Output]"
+              endId="Package\DF_CategoryAvg\Conditional Split.Inputs[Conditional Split Input]"
+              name="Derived Column Output"
+              startId="Package\DF_CategoryAvg\Derived Column.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DF_CategoryAvg.Paths[Derived Column Output1]"
+              endId="Package\DF_CategoryAvg\Derived Column 2.Inputs[Derived Column Input]"
+              name="Derived Column Output"
+              startId="Package\DF_CategoryAvg\Derived Column 1.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DF_CategoryAvg.Paths[Derived Column Output2]"
+              endId="Package\DF_CategoryAvg\Flat File Destination.Inputs[Flat File Destination Input]"
+              name="Derived Column Output"
+              startId="Package\DF_CategoryAvg\Derived Column 2.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DF_CategoryAvg.Paths[Keep]"
+              endId="Package\DF_CategoryAvg\Lookup.Inputs[Lookup Input]"
+              name="Keep"
+              startId="Package\DF_CategoryAvg\Conditional Split.Outputs[Keep]" />
+            <path
+              refId="Package\DF_CategoryAvg.Paths[Lookup Match Output]"
+              endId="Package\DF_CategoryAvg\Aggregate.Inputs[Aggregate Input 1]"
+              name="Lookup Match Output"
+              startId="Package\DF_CategoryAvg\Lookup.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\DF_CategoryAvg.Paths[Merge Join Output]"
+              endId="Package\DF_CategoryAvg\Derived Column 1.Inputs[Derived Column Input]"
+              name="Merge Join Output"
+              startId="Package\DF_CategoryAvg\Merge Join.Outputs[Merge Join Output]" />
+            <path
+              refId="Package\DF_CategoryAvg.Paths[Multicast Output 1]"
+              endId="Package\DF_CategoryAvg\Sort.Inputs[Sort Input]"
+              name="Multicast Output 1"
+              startId="Package\DF_CategoryAvg\Multicast.Outputs[Multicast Output 1]" />
+            <path
+              refId="Package\DF_CategoryAvg.Paths[Multicast Output 2]"
+              endId="Package\DF_CategoryAvg\Aggregate 1.Inputs[Aggregate Input 1]"
+              name="Multicast Output 2"
+              startId="Package\DF_CategoryAvg\Multicast.Outputs[Multicast Output 2]" />
+            <path
+              refId="Package\DF_CategoryAvg.Paths[OLE DB Source Output]"
+              endId="Package\DF_CategoryAvg\Derived Column.Inputs[Derived Column Input]"
+              name="OLE DB Source Output"
+              startId="Package\DF_CategoryAvg\OLE DB Source.Outputs[OLE DB Source Output]" />
+            <path
+              refId="Package\DF_CategoryAvg.Paths[Sort Output]"
+              endId="Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Left Input]"
+              name="Sort Output"
+              startId="Package\DF_CategoryAvg\Sort.Outputs[Sort Output]" />
+            <path
+              refId="Package\DF_CategoryAvg.Paths[Sort Output1]"
+              endId="Package\DF_CategoryAvg\Merge Join.Inputs[Merge Join Right Input]"
+              name="Sort Output"
+              startId="Package\DF_CategoryAvg\Sort 1.Outputs[Sort Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="157,42"
+          Id="Package\DF_CategoryAvg"
+          TopLeft="63,55" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\DF_CategoryAvg">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="136,42"
+          Id="Package\DF_CategoryAvg\Aggregate 1"
+          TopLeft="242,497" />
+        <NodeLayout
+          Size="163,42"
+          Id="Package\DF_CategoryAvg\Derived Column 2"
+          TopLeft="125,795" />
+        <NodeLayout
+          Size="113,42"
+          Id="Package\DF_CategoryAvg\Lookup"
+          TopLeft="128,282" />
+        <NodeLayout
+          Size="107,42"
+          Id="Package\DF_CategoryAvg\Sort 1"
+          TopLeft="264,574" />
+        <NodeLayout
+          Size="155,42"
+          Id="Package\DF_CategoryAvg\Conditional Split"
+          TopLeft="111,198" />
+        <NodeLayout
+          Size="130,42"
+          Id="Package\DF_CategoryAvg\Merge Join"
+          TopLeft="134,648" />
+        <NodeLayout
+          Size="163,42"
+          Id="Package\DF_CategoryAvg\Derived Column 1"
+          TopLeft="119,721" />
+        <NodeLayout
+          Size="150,42"
+          Id="Package\DF_CategoryAvg\OLE DB Source"
+          TopLeft="105,23" />
+        <NodeLayout
+          Size="172,42"
+          Id="Package\DF_CategoryAvg\Flat File Destination"
+          TopLeft="124,869" />
+        <NodeLayout
+          Size="120,42"
+          Id="Package\DF_CategoryAvg\Multicast"
+          TopLeft="126,422" />
+        <NodeLayout
+          Size="154,42"
+          Id="Package\DF_CategoryAvg\Derived Column"
+          TopLeft="109,112" />
+        <NodeLayout
+          Size="98,42"
+          Id="Package\DF_CategoryAvg\Sort"
+          TopLeft="28,485" />
+        <NodeLayout
+          Size="127,42"
+          Id="Package\DF_CategoryAvg\Aggregate"
+          TopLeft="123,354" />
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[Sort Output1]"
+          TopLeft="317.5,616">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-98.1666666666667,32"
+              Start="0,0"
+              End="-98.1666666666667,24.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,14.9665653495441" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,14.9665653495441"
+                    Point2="0,18.9665653495441"
+                    Point3="-4,18.9665653495441" />
+                  <mssgle:LineSegment
+                    End="-94.1666666666667,18.9665653495441" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-94.1666666666667,18.9665653495441"
+                    Point2="-98.1666666666667,18.9665653495441"
+                    Point3="-98.1666666666667,22.9665653495441" />
+                  <mssgle:LineSegment
+                    End="-98.1666666666667,24.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[Sort Output]"
+          TopLeft="77,527">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="101.666666666667,121"
+              Start="0,0"
+              End="101.666666666667,113.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,67.7173252279635" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,67.7173252279635"
+                    Point2="0,71.7173252279635"
+                    Point3="4,71.7173252279635" />
+                  <mssgle:LineSegment
+                    End="97.6666666666667,71.7173252279635" />
+                  <mssgle:CubicBezierSegment
+                    Point1="97.6666666666667,71.7173252279635"
+                    Point2="101.666666666667,71.7173252279635"
+                    Point3="101.666666666667,75.7173252279635" />
+                  <mssgle:LineSegment
+                    End="101.666666666667,113.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[OLE DB Source Output]"
+          TopLeft="183,65">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,47"
+              Start="0,0"
+              End="0,39.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,39.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[Multicast Output 2]"
+          TopLeft="186,464">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="124,33"
+              Start="0,0"
+              End="124,25.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,12.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,12.5"
+                    Point2="0,16.5"
+                    Point3="4,16.5" />
+                  <mssgle:LineSegment
+                    End="120,16.5" />
+                  <mssgle:CubicBezierSegment
+                    Point1="120,16.5"
+                    Point2="124,16.5"
+                    Point3="124,20.5" />
+                  <mssgle:LineSegment
+                    End="124,25.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[Multicast Output 1]"
+          TopLeft="126,443">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-49,42"
+              Start="0,0"
+              End="-49,34.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-45,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-45,0"
+                    Point2="-49,0"
+                    Point3="-49,4" />
+                  <mssgle:LineSegment
+                    End="-49,34.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[Merge Join Output]"
+          TopLeft="199.75,690">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,31"
+              Start="0,0"
+              End="0,23.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,23.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[Lookup Match Output]"
+          TopLeft="185.5,324">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,30"
+              Start="0,0"
+              End="0,22.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,22.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-48.19138671875,5.4453125,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[Keep]"
+          TopLeft="186.5,240">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,42"
+              Start="0,0"
+              End="0,34.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,34.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-11.4509765625,11.60888671875,22.901953125,11.2822265625"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[Derived Column Output2]"
+          TopLeft="208.25,837">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,32"
+              Start="0,0"
+              End="0,24.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,24.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[Derived Column Output1]"
+          TopLeft="203.5,763">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,32"
+              Start="0,0"
+              End="0,24.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,24.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[Derived Column Output]"
+          TopLeft="187.25,154">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,44"
+              Start="0,0"
+              End="0,36.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,36.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[Aggregate Output 11]"
+          TopLeft="313.75,539">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,35"
+              Start="0,0"
+              End="0,27.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,27.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\DF_CategoryAvg.Paths[Aggregate Output 1]"
+          TopLeft="186.25,396">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,26"
+              Start="0,0"
+              End="0,18.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,18.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-8,1.25,16,16"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DF_CategoryAvg\Lookup">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:string">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[dbo].[Truths_IS]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:string">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\DF_CategoryAvg\OLE DB Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

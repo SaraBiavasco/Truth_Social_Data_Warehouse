@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34031.81
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "Assignment_9", "Assignment_9\Assignment_9.dtproj", "{257AEDD5-EF60-449B-8072-FDCC71E431F0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{257AEDD5-EF60-449B-8072-FDCC71E431F0}.Development|Default.ActiveCfg = Development
+		{257AEDD5-EF60-449B-8072-FDCC71E431F0}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {788C4B00-982E-4F91-927A-8C1607969797}
+	EndGlobalSection
+EndGlobal

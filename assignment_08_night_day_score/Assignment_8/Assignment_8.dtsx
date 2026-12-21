@@ -1,0 +1,1188 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/3/2026 4:56:09 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="UTENTE-Q3NL7IKE"
+  DTS:CreatorName="UTENTE-Q3NL7IKE\LDS"
+  DTS:DTSID="{2E9BF404-F5F5-4A26-B0FC-3ED742C2A49C}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5270.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionBuild="1"
+  DTS:VersionGUID="{73C58E77-CC7C-4FA6-8BF1-3ECAD63759F6}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[131.114.50.57.Group_ID_14_DB.Group_ID_14]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{73CC6DAB-2A41-4B69-AE6F-524B4935F1E4}"
+      DTS:ObjectName="131.114.50.57.Group_ID_14_DB.Group_ID_14">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=131.114.50.57;User ID=Group_ID_14;Initial Catalog=Group_ID_14_DB;Provider=SQLNCLI11.1;Persist Security Info=True;Application Name=SSIS-Package-{73CC6DAB-2A41-4B69-AE6F-524B4935F1E4}131.114.50.57.Group_ID_14_DB.Group_ID_14;Auto Translate=False;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAFFZgJGxirUy0hQP3pMtQZAAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABfoYsRWpsPejrhq1IU3KyngeV1n2u31IGVkewU37Y6QAAAAAAOgAAAAAIAACAAAACm0RxcPxBdt8GhQip1jYp3bTOfy/Z7jzL0mIfByOs7rSAAAAB4LAU8c9u/qD6jkHaRIGbUfDiIElaIArbaYJNcarpi1EAAAAB1AOYPbYyLz0yOm/gayLUo51wOvagVe6bxYyWDINiixaF9CdT+3hK7wTvWdUX9DCvjlPXn9RbmwoPQmrHJb/Wt</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[NightDayScore.csv]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{7825DAB0-A6D5-4CF6-9868-A1CE4B5E9EB5}"
+      DTS:ObjectName="NightDayScore.csv">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="C:\truth-social-data-warehouse\results\NIghtDayScore.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="3"
+              DTS:TextQualified="True"
+              DTS:ObjectName="AuthorId"
+              DTS:DTSID="{BBEA91DC-1454-4010-8A64-C2F5ED255D40}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="PostNight"
+              DTS:DTSID="{B42FD058-4200-4912-AD1A-C71D7FE487E2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="PostDay"
+              DTS:DTSID="{32E6EE15-96CC-4649-B67D-6A74845E4CA5}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="LikeNight"
+              DTS:DTSID="{3DC7537C-C6A3-4CFB-80EF-FEE3CE0AF3E8}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="20"
+              DTS:TextQualified="True"
+              DTS:ObjectName="LikeDay"
+              DTS:DTSID="{A832629A-1053-4331-8203-7B23A2C6C838}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:DataType="5"
+              DTS:TextQualified="True"
+              DTS:ObjectName="PostScore"
+              DTS:DTSID="{99E82EC0-1D56-4CA7-AD37-57A59C39BD96}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:DataType="5"
+              DTS:TextQualified="True"
+              DTS:ObjectName="LikeScore"
+              DTS:DTSID="{7E0ED0CE-0C76-4120-9B4D-3A5B241BE1B5}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\DF_NightDay"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{F64EDEC0-EDAC-4446-8E0D-97CC71A6DA1B}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="DF_NightDay"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\DF_NightDay\Aggregate"
+              componentClassID="Microsoft.Aggregate"
+              contactInfo="Aggregate;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;3"
+              description="Aggregates data with functions such as Average, Sum, Count, Max, and Min. For example, group data to compute the sum of sales per product or the average visits per day."
+              name="Aggregate"
+              version="3">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                  name="KeyScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                  name="Keys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of distinct values in a column that the aggregation counts distinctly. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no CountDistinctScale value is used."
+                  name="CountDistinctScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of distinct values in a column that the aggregation counts distinctly. If a CountDistinctScale value is specified, the value in CountDistinctKeys takes precedence."
+                  name="CountDistinctKeys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage by which memory can be extended during the aggregation. Valid values are between 1 and 100."
+                  name="AutoExtendFactor">25</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\DF_NightDay\Aggregate.Inputs[Aggregate Input 1]"
+                  name="Aggregate Input 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_NightDay\Aggregate.Inputs[Aggregate Input 1].Columns[AuthorId]"
+                      cachedDataType="i4"
+                      cachedName="AuthorId"
+                      lineageId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[AuthorId]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Aggregate.Inputs[Aggregate Input 1].Columns[PostNight]"
+                      cachedDataType="i4"
+                      cachedName="PostNight"
+                      lineageId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[PostNight]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Aggregate.Inputs[Aggregate Input 1].Columns[PostDay]"
+                      cachedDataType="i4"
+                      cachedName="PostDay"
+                      lineageId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[PostDay]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Aggregate.Inputs[Aggregate Input 1].Columns[LikeNight]"
+                      cachedDataType="i4"
+                      cachedName="LikeNight"
+                      lineageId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[LikeNight]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Aggregate.Inputs[Aggregate Input 1].Columns[LikeDay]"
+                      cachedDataType="i4"
+                      cachedName="LikeDay"
+                      lineageId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[LikeDay]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1]"
+                  name="Aggregate Output 1">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                      name="KeyScale"
+                      typeConverter="KeyScaleType">0</property>
+                    <property
+                      dataType="System.Null"
+                      description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                      name="Keys" />
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[AuthorId]"
+                      dataType="i4"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[AuthorId]"
+                      name="AuthorId">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[AuthorId]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[PostNight]"
+                      dataType="i8"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[PostNight]"
+                      name="PostNight">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[PostNight]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[PostDay]"
+                      dataType="i8"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[PostDay]"
+                      name="PostDay">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[PostDay]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[LikeNight]"
+                      dataType="i8"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[LikeNight]"
+                      name="LikeNight">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[LikeNight]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[LikeDay]"
+                      dataType="i8"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[LikeDay]"
+                      name="LikeDay">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[LikeDay]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">4</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_NightDay\Derived Column"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Derived Column"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DF_NightDay\Derived Column.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_NightDay\Derived Column.Inputs[Derived Column Input].Columns[EventDateTimeET]"
+                      cachedDataType="dbTime2"
+                      cachedName="EventDateTimeET"
+                      lineageId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventDateTimeET]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_NightDay\Derived Column.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DF_NightDay\Derived Column.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column.Outputs[Derived Column Output].Columns[Ora]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_NightDay\Derived Column.Outputs[Derived Column Output].Columns[Ora]"
+                      name="Ora"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">[DATEPART]("hh",(DT_DBTIMESTAMP)#{Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventDateTimeET]})</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">DATEPART("hh",(DT_DBTIMESTAMP)EventDateTimeET)</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF_NightDay\Derived Column.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DF_NightDay\Derived Column.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF_NightDay\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF_NightDay\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_NightDay\Derived Column 1"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Derived Column 1"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DF_NightDay\Derived Column 1.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_NightDay\Derived Column 1.Inputs[Derived Column Input].Columns[EventType]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="3"
+                      cachedName="EventType"
+                      lineageId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Derived Column 1.Inputs[Derived Column Input].Columns[Ora]"
+                      cachedDataType="i4"
+                      cachedName="Ora"
+                      lineageId="Package\DF_NightDay\Derived Column.Outputs[Derived Column Output].Columns[Ora]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DF_NightDay\Derived Column 1.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[PostNight]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[PostNight]"
+                      name="PostNight"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">([TRIM](#{Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]}) == "CR" &amp;&amp; (#{Package\DF_NightDay\Derived Column.Outputs[Derived Column Output].Columns[Ora]} &gt;= 20 || #{Package\DF_NightDay\Derived Column.Outputs[Derived Column Output].Columns[Ora]} &lt; 8)) ? 1 : 0</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(TRIM(EventType) == "CR" &amp;&amp; (Ora &gt;= 20 || Ora &lt; 8)) ? 1 : 0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[PostDay]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[PostDay]"
+                      name="PostDay"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">([TRIM](#{Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]}) == "CR" &amp;&amp; #{Package\DF_NightDay\Derived Column.Outputs[Derived Column Output].Columns[Ora]} &gt;= 8 &amp;&amp; #{Package\DF_NightDay\Derived Column.Outputs[Derived Column Output].Columns[Ora]} &lt; 20) ? 1 : 0</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(TRIM(EventType) == "CR" &amp;&amp; Ora &gt;= 8 &amp;&amp; Ora &lt; 20) ? 1 : 0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[LikeNight]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[LikeNight]"
+                      name="LikeNight"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">([TRIM](#{Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]}) == "LI" &amp;&amp; (#{Package\DF_NightDay\Derived Column.Outputs[Derived Column Output].Columns[Ora]} &gt;= 20 || #{Package\DF_NightDay\Derived Column.Outputs[Derived Column Output].Columns[Ora]} &lt; 8)) ? 1 : 0</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(TRIM(EventType) == "LI" &amp;&amp; (Ora &gt;= 20 || Ora &lt; 8)) ? 1 : 0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[LikeDay]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output].Columns[LikeDay]"
+                      name="LikeDay"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">([TRIM](#{Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]}) == "LI" &amp;&amp; #{Package\DF_NightDay\Derived Column.Outputs[Derived Column Output].Columns[Ora]} &gt;= 8 &amp;&amp; #{Package\DF_NightDay\Derived Column.Outputs[Derived Column Output].Columns[Ora]} &lt; 20) ? 1 : 0</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">(TRIM(EventType) == "LI" &amp;&amp; Ora &gt;= 8 &amp;&amp; Ora &lt; 20) ? 1 : 0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DF_NightDay\Derived Column 1.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_NightDay\Derived Column 2"
+              componentClassID="Microsoft.DerivedColumn"
+              contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+              description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+              name="Derived Column 2"
+              usesDispositions="true">
+              <inputs>
+                <input
+                  refId="Package\DF_NightDay\Derived Column 2.Inputs[Derived Column Input]"
+                  description="Input to the Derived Column Transformation"
+                  name="Derived Column Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_NightDay\Derived Column 2.Inputs[Derived Column Input].Columns[PostNight]"
+                      cachedDataType="i8"
+                      cachedName="PostNight"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[PostNight]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Derived Column 2.Inputs[Derived Column Input].Columns[PostDay]"
+                      cachedDataType="i8"
+                      cachedName="PostDay"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[PostDay]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Derived Column 2.Inputs[Derived Column Input].Columns[LikeNight]"
+                      cachedDataType="i8"
+                      cachedName="LikeNight"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[LikeNight]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Derived Column 2.Inputs[Derived Column Input].Columns[LikeDay]"
+                      cachedDataType="i8"
+                      cachedName="LikeDay"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[LikeDay]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Output]"
+                  description="Default Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  name="Derived Column Output"
+                  synchronousInputId="Package\DF_NightDay\Derived Column 2.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Output].Columns[PostScore]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Output].Columns[PostScore]"
+                      name="PostScore"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">#{Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[PostDay]} == 0 ? NULL(DT_R8) : (DT_R8)#{Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[PostNight]} / #{Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[PostDay]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">PostDay == 0 ? NULL(DT_R8) : (DT_R8)PostNight / PostDay</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Output].Columns[LikeScore]"
+                      dataType="r8"
+                      errorOrTruncationOperation="Computation"
+                      errorRowDisposition="FailComponent"
+                      lineageId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Output].Columns[LikeScore]"
+                      name="LikeScore"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Expression"
+                          name="Expression">#{Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[LikeDay]} == 0 ? NULL(DT_R8) : (DT_R8)#{Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[LikeNight]} / #{Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[LikeDay]}</property>
+                        <property
+                          containsID="true"
+                          dataType="System.String"
+                          description="Derived Column Friendly Expression"
+                          expressionType="Notify"
+                          name="FriendlyExpression">LikeDay == 0 ? NULL(DT_R8) : (DT_R8)LikeNight / LikeDay</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Error Output]"
+                  description="Error Output of the Derived Column Transformation"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Derived Column Error Output"
+                  synchronousInputId="Package\DF_NightDay\Derived Column 2.Inputs[Derived Column Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\DF_NightDay\Flat File Destination"
+              componentClassID="Microsoft.FlatFileDestination"
+              contactInfo="Flat File Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Destination"
+              localeId="1033"
+              name="Flat File Destination"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether the data will overwrite or append to the destination file."
+                  name="Overwrite">true</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the text to write to the destination file before any data is written."
+                  expressionType="Notify"
+                  name="Header" />
+                <property
+                  dataType="System.Boolean"
+                  description="When text qualifier is enabled, specifies whether the text qualifier in the data written to the destination file will be escaped or not."
+                  name="EscapeQualifier">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DF_NightDay\Flat File Destination.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[NightDayScore.csv]"
+                  connectionManagerRefId="Package.ConnectionManagers[NightDayScore.csv]"
+                  name="FlatFileConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input]"
+                  hasSideEffects="true"
+                  name="Flat File Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].Columns[AuthorId]"
+                      cachedDataType="i4"
+                      cachedName="AuthorId"
+                      externalMetadataColumnId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[AuthorId]"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[AuthorId]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].Columns[PostNight]"
+                      cachedDataType="i8"
+                      cachedName="PostNight"
+                      externalMetadataColumnId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[PostNight]"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[PostNight]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].Columns[PostDay]"
+                      cachedDataType="i8"
+                      cachedName="PostDay"
+                      externalMetadataColumnId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[PostDay]"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[PostDay]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].Columns[LikeNight]"
+                      cachedDataType="i8"
+                      cachedName="LikeNight"
+                      externalMetadataColumnId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[LikeNight]"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[LikeNight]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].Columns[LikeDay]"
+                      cachedDataType="i8"
+                      cachedName="LikeDay"
+                      externalMetadataColumnId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[LikeDay]"
+                      lineageId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1].Columns[LikeDay]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].Columns[PostScore]"
+                      cachedDataType="r8"
+                      cachedName="PostScore"
+                      externalMetadataColumnId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[PostScore]"
+                      lineageId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Output].Columns[PostScore]" />
+                    <inputColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].Columns[LikeScore]"
+                      cachedDataType="r8"
+                      cachedName="LikeScore"
+                      externalMetadataColumnId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[LikeScore]"
+                      lineageId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Output].Columns[LikeScore]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[AuthorId]"
+                      dataType="i4"
+                      name="AuthorId" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[PostNight]"
+                      dataType="i8"
+                      name="PostNight" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[PostDay]"
+                      dataType="i8"
+                      name="PostDay" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[LikeNight]"
+                      dataType="i8"
+                      name="LikeNight" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[LikeDay]"
+                      dataType="i8"
+                      name="LikeDay" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[PostScore]"
+                      dataType="r8"
+                      name="PostScore" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input].ExternalColumns[LikeScore]"
+                      dataType="r8"
+                      name="LikeScore" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+            </component>
+            <component
+              refId="Package\DF_NightDay\OLE DB Source"
+              componentClassID="Microsoft.OLEDBSource"
+              contactInfo="OLE DB Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;7"
+              description="OLE DB Source"
+              name="OLE DB Source"
+              usesDispositions="true"
+              version="7">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[Events_IS]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.String"
+                  description="The variable that contains the SQL command to be executed."
+                  name="SqlCommandVariable"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">0</property>
+                <property
+                  dataType="System.String"
+                  description="The mappings between the parameters in the SQL command and variables."
+                  name="ParameterMapping"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\DF_NightDay\OLE DB Source.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[131.114.50.57.Group_ID_14_DB.Group_ID_14]"
+                  connectionManagerRefId="Package.ConnectionManagers[131.114.50.57.Group_ID_14_DB.Group_ID_14]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output]"
+                  name="OLE DB Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[EventType]"
+                      length="3"
+                      lineageId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventType]"
+                      name="EventType"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[AuthorId]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[AuthorId]"
+                      lineageId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[AuthorId]"
+                      name="AuthorId"
+                      truncationRowDisposition="FailComponent" />
+                    <outputColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventDateTimeET]"
+                      dataType="dbTime2"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[EventDateTimeET]"
+                      lineageId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].Columns[EventDateTimeET]"
+                      name="EventDateTimeET"
+                      truncationRowDisposition="FailComponent" />
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[EventId]"
+                      dataType="i4"
+                      name="EventId" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[UserId]"
+                      dataType="i4"
+                      name="UserId" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[AuthorId]"
+                      dataType="i4"
+                      name="AuthorId" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[TruthId]"
+                      dataType="i8"
+                      name="TruthId" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[DateId]"
+                      dataType="i4"
+                      name="DateId" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[EventType]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      name="EventType" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[Hashtag]"
+                      dataType="wstr"
+                      length="512"
+                      name="Hashtag" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[MediaSizeMB]"
+                      dataType="r8"
+                      name="MediaSizeMB" />
+                    <externalMetadataColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output].ExternalColumns[EventDateTimeET]"
+                      dataType="dbTime2"
+                      name="EventDateTimeET" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Error Output]"
+                  isErrorOut="true"
+                  name="OLE DB Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                    <outputColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[EventType]"
+                      codePage="1252"
+                      dataType="str"
+                      length="3"
+                      lineageId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[EventType]"
+                      name="EventType" />
+                    <outputColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[AuthorId]"
+                      dataType="i4"
+                      lineageId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[AuthorId]"
+                      name="AuthorId" />
+                    <outputColumn
+                      refId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[EventDateTimeET]"
+                      dataType="dbTime2"
+                      lineageId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Error Output].Columns[EventDateTimeET]"
+                      name="EventDateTimeET" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\DF_NightDay.Paths[Aggregate Output 1]"
+              endId="Package\DF_NightDay\Derived Column 2.Inputs[Derived Column Input]"
+              name="Aggregate Output 1"
+              startId="Package\DF_NightDay\Aggregate.Outputs[Aggregate Output 1]" />
+            <path
+              refId="Package\DF_NightDay.Paths[Derived Column Output]"
+              endId="Package\DF_NightDay\Derived Column 1.Inputs[Derived Column Input]"
+              name="Derived Column Output"
+              startId="Package\DF_NightDay\Derived Column.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DF_NightDay.Paths[Derived Column Output1]"
+              endId="Package\DF_NightDay\Aggregate.Inputs[Aggregate Input 1]"
+              name="Derived Column Output"
+              startId="Package\DF_NightDay\Derived Column 1.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DF_NightDay.Paths[Derived Column Output2]"
+              endId="Package\DF_NightDay\Flat File Destination.Inputs[Flat File Destination Input]"
+              name="Derived Column Output"
+              startId="Package\DF_NightDay\Derived Column 2.Outputs[Derived Column Output]" />
+            <path
+              refId="Package\DF_NightDay.Paths[OLE DB Source Output]"
+              endId="Package\DF_NightDay\Derived Column.Inputs[Derived Column Input]"
+              name="OLE DB Source Output"
+              startId="Package\DF_NightDay\OLE DB Source.Outputs[OLE DB Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="141,42"
+          Id="Package\DF_NightDay"
+          TopLeft="101,49" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\DF_NightDay">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="150,42"
+          Id="Package\DF_NightDay\OLE DB Source"
+          TopLeft="166,36" />
+        <NodeLayout
+          Size="154,42"
+          Id="Package\DF_NightDay\Derived Column"
+          TopLeft="166,117" />
+        <EdgeLayout
+          Id="Package\DF_NightDay.Paths[OLE DB Source Output]"
+          TopLeft="242,78">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,39"
+              Start="0,0"
+              End="0,31.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,31.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="163,42"
+          Id="Package\DF_NightDay\Derived Column 1"
+          TopLeft="162,196" />
+        <EdgeLayout
+          Id="Package\DF_NightDay.Paths[Derived Column Output]"
+          TopLeft="243.25,159">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,37"
+              Start="0,0"
+              End="0,29.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,29.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="127,42"
+          Id="Package\DF_NightDay\Aggregate"
+          TopLeft="179,279" />
+        <EdgeLayout
+          Id="Package\DF_NightDay.Paths[Derived Column Output1]"
+          TopLeft="243,238">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,41"
+              Start="0,0"
+              End="0,33.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,33.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="163,42"
+          Id="Package\DF_NightDay\Derived Column 2"
+          TopLeft="165,362" />
+        <EdgeLayout
+          Id="Package\DF_NightDay.Paths[Aggregate Output 1]"
+          TopLeft="244.5,321">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,41"
+              Start="0,0"
+              End="0,33.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,33.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <NodeLayout
+          Size="172,42"
+          Id="Package\DF_NightDay\Flat File Destination"
+          TopLeft="167,454" />
+        <EdgeLayout
+          Id="Package\DF_NightDay.Paths[Derived Column Output2]"
+          TopLeft="249.75,404">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,50"
+              Start="0,0"
+              End="0,42.5">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,42.5" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\DF_NightDay\OLE DB Source">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
