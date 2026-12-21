@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+torch
+bertopic
+umap-learn
+sentence-transformers
+liac-arff
+lxml
+tqdm
+pyodbc
