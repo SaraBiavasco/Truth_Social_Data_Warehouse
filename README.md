@@ -66,10 +66,10 @@ erDiagram
 04_split_tables.py                    one CSV per warehouse table (standard library only)
 05_load_dw_python.py                  loads the warehouse with pyodbc
 06_download_events.py                 downloads a sample of the event table
-Assignments 7-13                        SSIS projects, queries on the data warehouse
-Assignment 14                              SSAS multidimensional project (cube, dimensions, DSV)
-Assignment 15-19                                   MDX queries on the cube
-Assignments 20-21                             Power BI reports (.pbix, live connection to the cube) and screenshots
+Assignments 7-13                      SSIS projects, queries on the data warehouse
+Assignment 14                         SSAS multidimensional project (cube, dimensions, DSV)
+Assignment 15-19                      MDX queries on the cube
+Assignments 20-21                     Power BI reports (.pbix, live connection to the cube) and screenshots
 
 ```
 
