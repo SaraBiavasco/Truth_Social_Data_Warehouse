@@ -2,7 +2,7 @@
 
 End-to-end Business Intelligence project on about **930,000 Truth Social posts** and their event streams (posts, likes, reposts, replies). The pipeline goes from data cleaning and NLP topic modelling in Python to a **star-schema data warehouse on SQL Server**, ETL with **SSIS**, a multidimensional **SSAS cube** queried with **MDX**, and **Power BI** dashboards.
 
-University project for *Laboratory of Data Science* (Decision Support Systems, Module II), MSc in Data Science and Business Informatics, University of Pisa, A.Y. 2026/2027. Group project.
+University project for *Laboratory of Data Science* (Decision Support Systems, Module II), MSc in Data Science and Business Informatics, University of Pisa, A.Y. 2026/2027. Group project with: Alessia La Conca, Riccardo di Prima.
 
 ## Highlights
 
@@ -60,21 +60,17 @@ erDiagram
 ## Repository structure
 
 ```
-notebooks/
-  01_data_preparation.ipynb             cleaning and integration of all sources
-  02_post_categorization_bertopic.ipynb topic modelling and post categories
-sql/
-  03_create_dw_schema.sql               star schema (Python and SSIS copies)
-src/
-  04_split_tables.py                    one CSV per warehouse table (standard library only)
-  05_load_dw_python.py                  loads the warehouse with pyodbc
-  06_download_events.py                 downloads a sample of the event table
-ssis/                                   SSIS projects, assignments 7-13
-olap_cube/                              SSAS multidimensional project (cube, dimensions, DSV)
-mdx/                                    MDX queries on the cube
-dashboards/                             Power BI reports (.pbix, live connection to the cube) and screenshots
-results/                                outputs of the SSIS queries
-docs/                                   project report and guidelines
+01_data_preparation.ipynb             cleaning and integration of all sources
+02_post_categorization_bertopic.ipynb topic modelling and post categories
+03_create_dw_schema.sql               star schema (Python and SSIS copies)
+04_split_tables.py                    one CSV per warehouse table (standard library only)
+05_load_dw_python.py                  loads the warehouse with pyodbc
+06_download_events.py                 downloads a sample of the event table
+Assignments 7-13                        SSIS projects, queries on the data warehouse
+Assignment 14                              SSAS multidimensional project (cube, dimensions, DSV)
+Assignment 15-19                                   MDX queries on the cube
+Assignments 20-21                             Power BI reports (.pbix, live connection to the cube) and screenshots
+
 ```
 
 ## Tech stack
