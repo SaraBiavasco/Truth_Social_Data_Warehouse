@@ -2,7 +2,7 @@
 
 End-to-end Business Intelligence project on about **930,000 Truth Social posts** and their event streams (posts, likes, reposts, replies). The pipeline goes from data cleaning and NLP topic modelling in Python to a **star-schema data warehouse on SQL Server**, ETL with **SSIS**, a multidimensional **SSAS cube** queried with **MDX**, and **Power BI** dashboards.
 
-University project for *Laboratory of Data Science* (Decision Support Systems, Module II), MSc in Data Science and Business Informatics, University of Pisa, A.Y. 2026/2027. Group project with: Alessia La Conca, Riccardo Diprima
+University project for *Laboratory of Data Science* (Decision Support Systems, Module II), MSc in Data Science and Business Informatics, University of Pisa, A.Y. 2026/2027. Group project.
 
 ## Highlights
 
@@ -10,8 +10,8 @@ University project for *Laboratory of Data Science* (Decision Support Systems, M
 - **Post categorization with BERTopic**: sentence embeddings, UMAP and HDBSCAN on a 50k-post sample, outlier reduction and c-TF-IDF assignment of every post to one of **28 interpretable topics** (e.g. Covid and vaccines, Russia/Ukraine war, Border and immigration, 2020 election).
 - **Star-schema data warehouse** on SQL Server, with events as facts and users, posts and dates as dimensions. The warehouse was loaded twice: with a plain-Python loader (`pyodbc`, batched inserts) and with SSIS.
 - **SSIS ETL and analytics**: loading the full event table from the server, then night/day activity scores, monthly likes by category, trending and flopping posts per user and category, and custom queries on high-follower accounts and hashtags, built mostly with native SSIS components rather than SQL.
-- **OLAP cube (SSAS)** with date hierarchies and measures for events, likes, posts and media size, queried with **MDX** (year-over-year change by category, yearly media storage estimate).
-- **Power BI dashboards** on reactions to key events and on Donald Trump's activity over time.
+- **OLAP cube (SSAS)** with date hierarchies and measures for events, likes, posts and media size, queried with **MDX**: monthly events per account, yearly media storage estimate, year-over-year change by category, seasonal likes against the previous year, and detection of like spikes against a 3-month moving average.
+- **Power BI dashboards** connected live to the cube: the reaction to Biden's withdrawal from the 2024 race and Donald Trump's activity in 2022.
 
 ## Data warehouse schema
 
@@ -72,7 +72,7 @@ src/
 ssis/                                   SSIS projects, assignments 7-13
 olap_cube/                              SSAS multidimensional project (cube, dimensions, DSV)
 mdx/                                    MDX queries on the cube
-dashboards/                             Power BI screenshots
+dashboards/                             Power BI reports (.pbix, live connection to the cube) and screenshots
 results/                                outputs of the SSIS queries
 docs/                                   project report and guidelines
 ```

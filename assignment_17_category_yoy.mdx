@@ -1,0 +1,13 @@
+WITH MEMBER prev_events AS
+     ( [EventDatesDimension].[Event Year].currentmember.prevmember,
+       [Measures].[Events Count] )
+
+MEMBER perc_change AS
+     iif( prev_events = 0, null,
+          ( [Measures].[Events Count] - prev_events ) / prev_events ),
+     FORMAT_STRING = "Percent"
+
+SELECT { [Measures].[Events Count], prev_events, perc_change } ON COLUMNS,
+       nonempty( ( [TruthsDimension].[Category].[Category],
+                   [EventDatesDimension].[Event Year].[Event Year] ) ) ON ROWS
+FROM [Cubo_Events]

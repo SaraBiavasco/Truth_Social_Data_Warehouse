@@ -1,0 +1,7 @@
+SELECT
+    [Measures].[Events Count] ON COLUMNS,
+    NON EMPTY (
+        [EventDatesDimension].[Month Id].[Month Id].Members *
+        [UsersDimension].[User Id].Members
+    ) ON ROWS
+FROM [Cubo_Events];

@@ -1,0 +1,9 @@
+WITH MEMBER avg_media AS
+     iif( [Measures].[Posts Count] = 0, 0,
+          [Measures].[Media Size MB] / [Measures].[Posts Count] ), 
+		  FORMAT_STRING = "0.0000"
+
+SELECT { [Measures].[Media Size MB], [Measures].[Posts Count], avg_media } ON COLUMNS,
+       nonempty( [EventDatesDimension].[Event Year].[Event Year] )
+       + { [EventDatesDimension].[Event Year].[All] } ON ROWS
+FROM [Cubo_Events]

@@ -1,0 +1,31 @@
+WITH
+MEMBER [Measures].[Prev Year Avg] AS
+    Avg(
+        [TruthsDimension].[Category].[Category].Members,
+        (
+            ParallelPeriod([EventDatesDimension].[Gerarchia].[Event Year]),
+            [Measures].[Likes Count]
+        )
+    )
+
+MEMBER [Measures].[Increase %] AS
+    IIF(
+        [Measures].[Prev Year Avg] > 0,
+        ([Measures].[Likes Count] - [Measures].[Prev Year Avg]) / [Measures].[Prev Year Avg],
+        NULL
+    ),
+    FORMAT_STRING = "Percent"
+
+SELECT
+    {
+        [Measures].[Likes Count],
+        [Measures].[Prev Year Avg],
+        [Measures].[Increase %]
+    } ON COLUMNS,
+    Filter(
+        [EventDatesDimension].[Event Year].[Event Year].Members *
+        [EventDatesDimension].[Gerarchia].[Event Season].Members *
+        [TruthsDimension].[Category].[Category].Members,
+        [Measures].[Increase %] > 0
+    ) ON ROWS
+FROM [Cubo_Events];
