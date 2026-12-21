@@ -2,7 +2,7 @@
 
 End-to-end Business Intelligence project on about **930,000 Truth Social posts** and their event streams (posts, likes, reposts, replies). The pipeline goes from data cleaning and NLP topic modelling in Python to a **star-schema data warehouse on SQL Server**, ETL with **SSIS**, a multidimensional **SSAS cube** queried with **MDX**, and **Power BI** dashboards.
 
-University project for *Laboratory of Data Science* (Decision Support Systems, Module II), MSc in Data Science and Business Informatics, University of Pisa, A.Y. 2026/2027. Group project.
+University project for *Laboratory of Data Science* (Decision Support Systems, Module II), MSc in Data Science and Business Informatics, University of Pisa, A.Y. 2026/2027. Group project with: Alessia La Conca, Riccardo Diprima
 
 ## Highlights
 
